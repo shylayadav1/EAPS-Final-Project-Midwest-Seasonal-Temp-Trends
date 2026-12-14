@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.1
+xarray>=2024.1
+netCDF4>=1.6
+scipy>=1.11
+matplotlib>=3.8
+pytest>=8.0
+ipykernel>=6.29
+nbconvert>=7.16
+jupyter_client>=8.6

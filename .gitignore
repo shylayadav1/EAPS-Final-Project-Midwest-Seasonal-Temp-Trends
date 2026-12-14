@@ -1,0 +1,16 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large raw data files (download instructions in data/README.md)
+data/*.nc
+data/*.nc4
+data/*.grib*
+data/*.csv
+!data/README.md
+
+# OS
+.DS_Store
