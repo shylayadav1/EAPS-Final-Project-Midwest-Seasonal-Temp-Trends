@@ -47,3 +47,7 @@ Understanding seasonal warming across the Midwest (`36°N–49.5°N`, `80.5°W�
    jupyter nbconvert --to notebook --execute --inplace notebooks/final_analysis.ipynb
    ```
    Generated figures are saved to `figures/`.
+
+## Appendix: AI Usage Disclosure
+AI coding tools were used to assist with code review, refactoring suggestions, and test/documentation formatting. All scientific framing, data selection, execution, and interpretation were verified by the author.
+
